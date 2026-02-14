@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandwich Sandwich | Fresh Flavours. Great Sandwiches.</title>
+    <meta name="description"
+        content="Welcome to Sandwich Sandwich. Fresh flavours, quality ingredients, and the best sandwiches in town. Book your table today!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Sandwich Sandwich</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#booking">Book a Table</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero"
+            style="background: linear-gradient(rgba(232, 245, 233, 0.8), rgba(255, 255, 255, 0.8)), url('https://images.unsplash.com/photo-1509722747041-619f382b8d2d?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+            <div class="hero-content container">
+                <h1>Welcome to Sandwich Sandwich</h1>
+                <p>Fresh Flavours. Great Sandwiches.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#booking" class="btn btn-secondary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>About Us</h2>
+                    <p>At Sandwich Sandwich, we believe that a great sandwich starts with heart and soul. Located in the
+                        heart of the city, we pride ourselves on serving the freshest ingredients tucked between the
+                        most artisanal breads. Whether you're in for a quick lunch or a relaxed dinner, our vibe is
+                        always fresh and welcoming.</p>
+
+                    <div class="why-choose-us">
+                        <h3>Why Choose Us?</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Freshly made sandwiches</li>
+                            <li><i class="fas fa-check"></i> Quality ingredients</li>
+                            <li><i class="fas fa-check"></i> Friendly service</li>
+                            <li><i class="fas fa-check"></i> Relaxed dining atmosphere</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image-placeholder"
+                    style="background: url('https://images.unsplash.com/photo-1550507992-eb63ffee0847?auto=format&fit=crop&w=800&q=80'); background-size: cover; background-position: center; border-radius: 30px; height: 500px;">
+                    <!-- Restaurant Interior Imagery -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"
+                        style="background: url('https://images.unsplash.com/photo-1554522723-b2a47cb105e3?auto=format&fit=crop&w=600&q=80'); background-size: cover;">
+                    </div>
+                    <div class="gallery-item"
+                        style="background: url('https://images.unsplash.com/photo-1567234665766-49ad3ad748ab?auto=format&fit=crop&w=600&q=80'); background-size: cover;">
+                    </div>
+                    <div class="gallery-item"
+                        style="background: url('https://images.unsplash.com/photo-1521390188846-e2a3a97453a0?auto=format&fit=crop&w=600&q=80'); background-size: cover;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-categories">
+                <!-- Signature Sandwiches -->
+                <div class="menu-category">
+                    <h3>Signature Sandwiches</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>The Classic Clubhouse</h4>
+                                <p>Triple-decker with smoked turkey, crispy bacon, and local greens.</p>
+                                <span class="price">£8.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Avocado & Halloumi</h4>
+                                <p>Smashed avocado, grilled halloumi, and chili jam on sourdough.</p>
+                                <span class="price">£7.95</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salads & Sides -->
+                <div class="menu-category">
+                    <h3>Salads & Sides</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Sandwich Sandwich Super Green Salad</h4>
+                                <p>Kale, spinach, edamame, and avocado with a lemon-tahini dressing.</p>
+                                <span class="price">£6.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Sweet Potato Wedges</h4>
+                                <p>Crispy sweet potato wedges served with a pink garlic aioli.</p>
+                                <span class="price">£4.25</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wraps & Burgers -->
+                <div class="menu-category">
+                    <h3>Wraps & Burgers</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Pesto Chicken Wrap</h4>
+                                <p>Grilled chicken, homemade pesto, sun-dried tomatoes, and leafy greens.</p>
+                                <span class="price">£7.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Sandwich Sandwich Garden Burger</h4>
+                                <p>Plant-based patty, pink pickled onions, lettuce, and secret sauce.</p>
+                                <span class="price">£9.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts & Beverages -->
+                <div class="menu-category">
+                    <h3>Desserts & Beverages</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Pink Raspberry Cheesecake</h4>
+                                <p>Creamy cheesecake topped with fresh raspberries and coulis.</p>
+                                <span class="price">£5.25</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Fresh Mint Lemonade</h4>
+                                <p>Refreshing zesty lemonade with fresh mint and crushed ice.</p>
+                                <span class="price">£3.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-cta">
+                <a href="#booking" class="btn btn-primary">Book a Table</a>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="booking">
+            <div class="container">
+                <div class="booking-card">
+                    <h2>Book a Table</h2>
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Name" required>
+                        </div>
+                        <div class="form-group grid-2">
+                            <input type="tel" placeholder="Phone" required>
+                            <input type="email" placeholder="Email (optional)">
+                        </div>
+                        <div class="form-group grid-2">
+                            <input type="datetime-local" required>
+                            <input type="number" placeholder="Number of Guests" min="1" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Reserve Now</button>
+                    </form>
+                    <div class="whatsapp-booking">
+                        <p>Or book via</p>
+                        <a href="#" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Booking</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Find Us</h2>
+                    <ul class="contact-details">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Sandwich Lane, Bristol, BS1 1AB</li>
+                        <li><i class="fas fa-phone"></i> +44 117 123 4567</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 09:00 - 20:00 | Sun: 10:00 - 18:00</li>
+                        <li><i class="fas fa-envelope"></i> hello@sandwichsandwich.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2486.2366863641147!2d-2.5936495233835063!3d51.45388487179929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48718e79873099d5%3A0xb33887c34bbcd051!2sBristol%20City%20Centre!5e0!3m2!1sen!2suk!4v1707910000000!5m2!1sen!2suk"
+                        width="100%" height="400" style="border:0; border-radius: 20px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container">
+        <p>&copy; 2026 Sandwich Sandwich. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
